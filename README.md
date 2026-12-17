@@ -8,6 +8,11 @@ the quoted lines that prove it.
 Verdicts, amounts, actions and confidence all come from plain, testable Python over those facts. No money figure
 is ever written by a model, so a bad extraction shows up as a missed or short finding, never an invented one.
 
+<p align="center">
+  <img src="docs/grader-demo.gif" width="900" alt="Terminal replay of the grader's report card: score 99.6 of 100, every hard gate clear, 22 of 22 findings with $0 wrongly disputed">
+  <br><sub>Replay of the grader output committed in <a href="report_card.txt"><code>report_card.txt</code></a>.</sub>
+</p>
+
 ## Results
 
 | Check | Result |
